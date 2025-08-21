@@ -1,0 +1,6 @@
+# Enhanced HRM v1 architecture config
+
+name: enhanced_hrm_v1
+
+loss:
+  name: enhanced_hrm_loss
